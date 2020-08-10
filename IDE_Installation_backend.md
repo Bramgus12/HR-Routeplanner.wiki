@@ -8,14 +8,16 @@ To run this api on your own computer, follow these steps:
 like this below and put it in the folder `~/ProjectC/Back-end/src/main/resources`
 
     ``` properties
-    # the url to the database server which your server has to connect to
-    db_url=jdbc:postgresql://[host]/[Database name]:[database port]
-
-    # The username you have to use to login to the database
+    # Full jdbc url of the database
+    db_url=jdbc:postgresql://[host]:[database port]/[Database name]
+    # Username of the database
     db_username=[username]
-
-    # The password you have to use to login to the database
+    # Password of the database
     db_password=[password]
+    # Url of the database with the port
+    db_url_short=[host]:[database port]
+    # Name of the database
+    db_name=[database name]
     ```
     
 7. Create a file that is called: `file_path.properties` that has the layout like this below and put it in the folder `~/ProjectC/Back-end/src/main/resources`. The folder needs to have two subfolders that are called ElectionCourse and Locations
