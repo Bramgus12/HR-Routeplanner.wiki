@@ -10,6 +10,17 @@
 
 **This api uses BASIC API AUTHENTICATION for all the POST, PUT and DELETE endpoints. There are two roles a user can have: `"ADMIN"` and `"USER"`. Only admins can create and change users. Passwords will be encrypted and cannot be read by anyone after encryption.**
 
+**Error format:**
+```json
+{
+  "timestamp": "string",
+  "status": 0,
+  "error": "string",
+  "message": "string",
+  "path": "string"
+}
+```
+
 ## Navigation:
 1. [Address](API_address)
 2. [Building](API_building)
