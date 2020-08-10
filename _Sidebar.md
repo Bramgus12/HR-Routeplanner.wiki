@@ -1,5 +1,5 @@
 * [Home](Home)
-* Deployment
+* [Deployment](Deployment)
 
 <details>
 <summary>Backend</summary>
