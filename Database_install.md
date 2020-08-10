@@ -17,8 +17,8 @@ We used PostgreSQL on Ubuntu 20.04, so this instructions is for that configurati
     ```shell
     $ sudo -i -u postgres
     $ psql
-    postgres=# \password
-    postgres=# \q
+    \password
+    \q
     $ exit
     ```
 4. Create a database:
