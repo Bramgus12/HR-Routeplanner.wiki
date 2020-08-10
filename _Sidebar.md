@@ -4,7 +4,7 @@
 <details>
 <summary>Backend</summary>
 
-* [API Docu](API_docs/API_docs_navi)
+* [API Docu](API_docs_navi)
 * [Install instructions IDE](IDE_Installation_backend)
 * [Install instructions Database](Database_install)
 </details>
