@@ -1,3 +1,6 @@
+* [Home](Home)
+* Deployment
+
 <details>
 <summary>Backend</summary>
 
@@ -13,5 +16,3 @@
 
 * ...
 </details>
-
-* Deployment
