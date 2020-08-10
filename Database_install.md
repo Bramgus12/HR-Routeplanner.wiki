@@ -1,3 +1,9 @@
+**Navigation**
+* [Install instructions](#database-install-instructions)
+* [Database tables](#database-tables)
+
+
+## Database install instructions
 We used PostgreSQL on Ubuntu 20.04, so this instructions is for that configuration.
 1. Refresh your server's local package index:
     ```shell
@@ -19,7 +25,7 @@ We used PostgreSQL on Ubuntu 20.04, so this instructions is for that configurati
     ```shell
     $ sudo -u postgres createdb [Database Name]
     ```
-5. Now that postgres is installed and we created a database, we now need to make sure that we can access the database from outside of the server. For this we need to edit some files on the server and you need to obviously make sure that the firewall is set up correctly or that you have port forwarded the port 5432.
+5. [**OPTIONAL**] Now that postgres is installed and we created a database, we now need to make sure that we can access the database from outside of the server. For this we need to edit some files on the server and you need to obviously make sure that the firewall is set up correctly or that you have port forwarded the port 5432.
 
     1. Find out where your `postgresql.conf` file is located by executing the following commands:
         ```shell
@@ -48,3 +54,57 @@ We used PostgreSQL on Ubuntu 20.04, so this instructions is for that configurati
     ```shell
     $ sudo reboot now
     ```
+
+
+
+
+## Database Tables
+For this project we have defined Database tabled which are needed to keep the API running. You need to execute the following statements in order to make sure the database is configured correctly.
+```sql
+create table address
+(
+    id       serial primary key,
+    street   varchar,
+    number   integer,
+    city     varchar,
+    postal   varchar,
+    addition varchar
+);
+
+create table building
+(
+    id          serial primary key,
+    address_id  integer references address,
+    name        varchar
+);
+
+create table institute
+(
+    id   serial primary key,
+    name varchar
+);
+
+create table building_institute
+(
+    id           serial primary key,
+    building_id  integer references building,
+    institute_id integer references institute
+);
+
+create table elective_course
+(
+    electivecoursecode varchar(15) primary key,
+    electivecoursename varchar(255),
+    description        text
+);
+
+create table users
+(
+    id        serial primary key,
+    user_name varchar,
+    password  varchar,
+    authority varchar,
+    enabled   boolean
+);
+```
+
