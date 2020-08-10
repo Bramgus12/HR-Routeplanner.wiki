@@ -9,7 +9,7 @@
 <details>
 <summary>Frontend</summary>
 
-* ...
+* [Install instructions](Installation_Angular)
 </details>
 <details>
 <summary>Blender</summary>
