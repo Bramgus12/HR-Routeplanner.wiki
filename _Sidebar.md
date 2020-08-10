@@ -4,7 +4,7 @@
 <details>
 <summary>Backend</summary>
 
-* [Install instructions IDE](IDE_Installation_backend.md)
+* [Install instructions IDE](IDE_Installation_backend)
 </details>
 <details>
 <summary>Frontend</summary>
