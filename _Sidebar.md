@@ -1,4 +1,4 @@
-* [Home](/)
+* [Home](/Bramgus12/HR-Routeplanner/wiki)
 * Deployment
 
 <details>
