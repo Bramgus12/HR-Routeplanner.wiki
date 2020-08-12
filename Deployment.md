@@ -169,16 +169,16 @@ $ sudo apt install default-jdk
 ## Front-end
 1. Move into `~/HR-Routeplanner/Front-end`
 2. Install the Angular CLI (globally)
-    ```bash
-    npm install -g @angular/cli
+    ```shell
+    $ npm install -g @angular/cli
     ```
 3. Install the project dependencies:
-    ```bash
-    npm install
+    ```shell
+    $ npm install
     ```
 4. Build the front-end
-    ```bash
-    ng build --prod
+    ```shell
+    $ ng build --prod
     ```
 5. Copy the files of the just built front-end from `dist/hr-routeplanner-frontend/` to `~/HR-Routeplanner/Back-end/src/main/resources/static/`
 
@@ -202,10 +202,10 @@ PostgreSQL installation instructions & database tables can be found on [this wik
     WantedBy=multi-user.target
     ```
 2. Run the service by first reloading the systemctl daemon and then starting the service:
-    ```bash
-    sudo systemctl daemon-reload
-    sudo systemctl start hr-routeplanner.service
-    sudo systemctl enable hr-routeplanner.service
+    ```shell
+    $ sudo systemctl daemon-reload
+    $ sudo systemctl start hr-routeplanner.service
+    $ sudo systemctl enable hr-routeplanner.service
     ```
 
 ## Keeping up-to-date
