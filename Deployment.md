@@ -15,14 +15,14 @@
 * [PostgreSQL](Database_install)
 
 How to install NodeJS:
-```bash
-curl -sL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
-sudo apt-get install -y nodejs
+```shell
+$ curl -sL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+$ sudo apt-get install -y nodejs
 ```
 
 How to install OpenJDK:
-```bash
-sudo apt install default-jdk
+```shell
+$ sudo apt install default-jdk
 ```
 
 ## Back-end
