@@ -2,8 +2,25 @@
 * [Install instructions](#database-install-instructions)
 * [Database tables](#database-tables)
 
+## Database install instructions Docker
 
-## Database install instructions
+1. Install Docker
+    ```shell
+    $ sudo apt install docker.io
+    ```
+
+2. Pull docker image for postgres
+    ```shell
+    $ sudo docker pull postgres
+    ```
+
+3. Run docker image
+    ```shell
+    $ sudo docker run -p 5432:5432 --name postgres -e POSTGRES_PASSWORD=[password] -e POSTGRES_DB=[Database name] -d postgres
+    ```
+
+
+## Database install instructions traditionally
 We used PostgreSQL on Ubuntu 20.04, so this instructions is for that configuration.
 1. Refresh your server's local package index:
     ```shell
