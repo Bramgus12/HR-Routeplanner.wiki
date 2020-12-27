@@ -1,5 +1,6 @@
 **Navigation**
-* [Install instructions](#database-install-instructions)
+* [Install instructions docker](#database-install-instructions-docker)
+* [Install instructions traditional](#database-install-instructions-traditionally)
 * [Database tables](#database-tables)
 
 ## Database install instructions Docker
